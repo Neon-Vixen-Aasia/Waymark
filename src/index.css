@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, ui-serif, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f4efe4;
+    color: #261e18;
+    background-image: radial-gradient(rgba(116, 98, 76, 0.1) 0.75px, transparent 0.75px);
+    background-size: 24px 24px;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 45, "WONK" 0;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Classic vintage airmail envelope hairline trim */
+.airmail-trim {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #234b6e 0px,
+    #234b6e 12px,
+    #fcf9f2 12px,
+    #fcf9f2 20px,
+    #a93b2c 20px,
+    #a93b2c 32px,
+    #fcf9f2 32px,
+    #fcf9f2 40px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
